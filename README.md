@@ -1,2 +1,2 @@
-# -clat-hotel-website
+# Eclat-hotel-website
 Modern hotel resort website
